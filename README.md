@@ -29,9 +29,9 @@
 <p align="center"><a href="https://github.com/DarcyLuai/AcaTeX/releases">All releases</a> · <a href="https://github.com/DarcyLuai/AcaTeX/issues">Report an issue</a></p>
 
 
-> **macOS Lite 1.0.1:** [Download and release notes](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite). Developer ID signed, **not notarized**. No App Store purchases or built-in journal template catalog. Uses Tectonic and Biber; Complete's TeX Live incremental compilation is not enabled in Lite.
+> **macOS Lite 1.0.1:** [Download and release notes](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite). Developer ID signed and **notarized by Apple**. No App Store purchases or built-in journal template catalog. Uses Tectonic and Biber; Complete's TeX Live incremental compilation is not enabled in Lite.
 >
-> **macOS Lite 1.0.1：**[下载与更新说明](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)。已通过 Developer ID 签名，**尚未公证**。不含 App Store 支付或内置期刊模板目录，使用 Tectonic 和 Biber；未启用 Complete 的 TeX Live 增量编译。
+> **macOS Lite 1.0.1：**[下载与更新说明](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)。已通过 Developer ID 签名及 **Apple 公证**，公证票据已附加并验证。不含 App Store 支付或内置期刊模板目录，使用 Tectonic 和 Biber；未启用 Complete 的 TeX Live 增量编译。
 
 ---
 
