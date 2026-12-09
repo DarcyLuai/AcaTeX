@@ -8,7 +8,7 @@
 
 <p align="center">A visual, structured academic writing environment powered by LaTeX.</p>
 
-<p align="center"><strong>Public Preview · macOS Lite 1.0.1 (Apple Silicon) · Windows 0.5.5 (x64)</strong></p>
+<p align="center"><strong>macOS 1.0.1 · Full Version & Lite · Windows 0.5.5 (x64)</strong></p>
 
 <p align="center">Supports English and Chinese academic writing.</p>
 
@@ -17,9 +17,11 @@
   <a href="https://acatex.cn/help">Documentation / 使用说明</a>
 </p>
 
+<p align="center"><strong><a href="https://apps.apple.com/cn/app/acatex/id6833295844?mt=12">Get the Full Version on the Mac App Store · 在 Mac App Store 获取完整版</a></strong></p>
+
 <p align="center">
   <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite">
-    <img src="https://img.shields.io/badge/Download-macOS%20(Apple%20Silicon)-blue?style=for-the-badge&logo=apple" alt="Download AcaTeX for macOS">
+    <img src="https://img.shields.io/badge/Download-Lite%20for%20macOS-blue?style=for-the-badge&logo=apple" alt="Download AcaTeX Lite for macOS">
   </a>
   <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win">
     <img src="https://img.shields.io/badge/Download-Windows%20(x64)-blue?style=for-the-badge&logo=windows" alt="Download AcaTeX for Windows">
@@ -29,9 +31,11 @@
 <p align="center"><a href="https://github.com/DarcyLuai/AcaTeX/releases">All releases</a> · <a href="https://github.com/DarcyLuai/AcaTeX/issues">Report an issue</a></p>
 
 
-> **macOS Lite 1.0.1:** [Download and release notes](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite). Developer ID signed and **notarized by Apple**. No App Store purchases or built-in journal template catalog. Uses Tectonic and Biber; Complete's TeX Live incremental compilation is not enabled in Lite.
+> **Lite 1.0.1:** This update brings the latest Writing improvements to Lite, focusing on long-document editing, language compatibility, and a simpler workspace. [Download Lite](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite).
 >
-> **macOS Lite 1.0.1：**[下载与更新说明](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)。已通过 Developer ID 签名及 **Apple 公证**，公证票据已附加并验证。不含 App Store 支付或内置期刊模板目录，使用 Tectonic 和 Biber；未启用 Complete 的 TeX Live 增量编译。
+> **Lite 1.0.1：**本次更新同步最新 Writing 编辑体验，主要围绕长文写作、语言适配和界面交互进行优化。[下载 Lite](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)。
+>
+> For journal templates and the full LaTeX environment, [get the full version on the Mac App Store](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12). 需要期刊模板和完整 LaTeX 环境，可[在 App Store 获取完整版](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12)。
 
 ---
 
@@ -81,11 +85,14 @@ AcaTeX is not intended to replace LaTeX. It offers a more visual way to work wit
 
 ---
 
-## ✨ AcaTeX v0.5.0 — Highlights
+## ✨ 1.0.1 Update
 
-### 🪟 Now on Windows
+- **Long-document editing:** updated input and content handling reduces repeated work during continuous writing and revision.
+- **Language compatibility:** updated English and Simplified Chinese interface settings, with fonts and resources for multilingual typesetting retained.
+- **Lite interface refinements:** streamlined menus keep document creation, writing, equations, citations, and PDF preview together.
+- **The full academic workflow:** get journal templates, the full LaTeX environment and Page editing (Beta) in the [Mac App Store version](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12).
 
-AcaTeX v0.5.0 is available for **macOS (Apple Silicon)** and **Windows (x64)**. Each platform has its own GitHub Release, so installation packages and platform-specific notes are easy to find.
+## Academic writing tools
 
 ### 🤖 AI-compatible document editing
 
@@ -96,7 +103,7 @@ The **AcaTeX AI Protocol** enables a model-independent, review-first workflow wi
 3. **Import AI Changes** as a structured patch.
 4. Review proposed changes and save a **new copy**.
 
-The workflow uses stable document identities and validation to protect unrelated content. AcaTeX does not require an AI API key, does not automatically upload your manuscript, and does not silently overwrite the original document.
+Review proposed changes before saving them as a new copy. AcaTeX does not require an AI API key, does not automatically upload your manuscript, and does not silently overwrite the original document.
 
 ### 📄 Writing ↔ PDF
 
@@ -125,21 +132,9 @@ AcaTeX's native `.texflow` format preserves visual document structure and AcaTeX
 - Word import/export and LaTeX import/export workflows
 - Document Check for common document and reference issues
 
-### ⚡ Editing performance
-
-Version 0.5.0 includes improvements for complex documents with many citations and equations. Internal input-latency benchmarks (median / P95, milliseconds):
-
-| Scenario | Before | v0.5.0 |
-|---|---:|---:|
-| 20 paragraphs, PDF off | 16.6 / 18.3 | 16.6 / 18.2 |
-| 240 citations + 240 equations, PDF off | 66.1 / 149.1 | 24.3 / 65.0 |
-| 240 citations + 240 equations, PDF on | 75.8 / 163.8 | 24.0 / 81.0 |
-
-*Internal test results; actual performance depends on hardware and document complexity.*
-
 ### ⚙️ Typesetting compatibility
 
-Optional typesetting components can be managed from **Settings → Typesetting Components**, including installation, updates, and verification. AcaTeX aims to avoid requiring a complete multi-gigabyte TeX distribution for common writing tasks.
+Optional typesetting components can be managed from **Settings → Typesetting Components**, including installation and updates. AcaTeX aims to avoid requiring a complete multi-gigabyte TeX distribution for common writing tasks.
 
 ---
 
@@ -147,10 +142,11 @@ Optional typesetting components can be managed from **Settings → Typesetting C
 
 | Platform | Release | Package |
 |---|---|---|
-| **macOS — Apple Silicon** | [Lite 1.0.1 macOS](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | Download the `.dmg` asset |
-| **Windows — x64** | [v0.5.0 Windows](https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.0win) | Download the Windows installer asset |
+| **macOS — Full Version** | [Mac App Store](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12) | Journal templates, full LaTeX environment and Page editing (Beta) |
+| **macOS — Lite · Apple Silicon** | [Lite 1.0.1](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | Download the `.dmg` asset |
+| **Windows — x64** | [v0.5.5 Windows](https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win) | Download the Windows installer asset |
 
-**macOS:** Open the `.dmg`, drag AcaTeX into **Applications**, then launch it.
+**macOS:** Get the full version from the Mac App Store, or open the Lite `.dmg` and drag AcaTeX Lite into **Applications**.
 
 **Windows:** Download the installer from the Windows Release, run it, and launch AcaTeX.
 
@@ -207,11 +203,14 @@ AcaTeX 并不试图取代 LaTeX，而是提供一种更加直观的使用方式�
 
 ---
 
-## ✨ v0.5.0 主要更新
+## ✨ 1.0.1 更新说明
 
-### 🪟 Windows 与 macOS 双平台
+- **长文编辑更顺手：**改进连续输入与内容更新，减少频繁写作和修改时的重复处理。
+- **语言适配：**调整英语与简体中文界面配置，保留中文及多语言排版所需的字体与资源。
+- **Lite 界面优化：**精简相关菜单入口，集中保留新建文稿、正文写作、公式引用与 PDF 预览等常用功能。
+- **完整学术排版：**需要期刊模板、完整 LaTeX 环境和 Page 编辑（Beta），可[在 Mac App Store 获取完整版](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12)。
 
-AcaTeX v0.5.0 现提供 **macOS（Apple Silicon）** 与 **Windows（x64）** 版本。两个平台分别发布独立的 GitHub Release，可根据系统选择对应安装包。
+## 学术写作工具
 
 ### 🤖 AcaTeX AI Protocol
 
@@ -222,7 +221,7 @@ AcaTeX 提供模型无关的 AI 文档修改工作流，可配合 ChatGPT、Clau
 3. 将 AI 返回的结构化补丁通过 **导入 AI 修改** 带回 AcaTeX。
 4. 检查修改内容，确认后**另存为新副本**。
 
-该流程使用稳定对象 ID 和校验机制保护文档。AcaTeX 不要求配置 AI API Key，不自动上传论文，也不会静默覆盖原稿。
+你可以逐项检查修改，再保存为新副本。AcaTeX 不要求配置 AI API Key，不自动上传论文，也不会静默覆盖原稿。
 
 ### 📄 写作与 PDF 联动
 
@@ -251,18 +250,9 @@ AcaTeX 提供模型无关的 AI 文档修改工作流，可配合 ChatGPT、Clau
 - Word 与 LaTeX 导入、导出工作流
 - Document Check 文档检查
 
-### ⚡ 性能优化
-
-v0.5.0 优化了包含大量公式和引用的复杂文档输入性能。内部测试中，240 个引用与 240 个公式的文档：
-
-- **关闭 PDF 预览**：输入延迟中位数从 66.1 ms 降至 24.3 ms。
-- **开启 PDF 预览**：输入延迟中位数从 75.8 ms 降至 24.0 ms。
-
-以上为内部测试数据，实际表现因设备和文档而异。
-
 ### ⚙️ 排版兼容组件
 
-可通过 **设置 → 排版组件** 查看、安装、更新和验证可选排版组件，以支持更多复杂模板与依赖。
+可通过 **设置 → 排版组件** 查看、安装和更新可选排版组件，以支持更多复杂模板与依赖。
 
 ---
 
@@ -270,8 +260,9 @@ v0.5.0 优化了包含大量公式和引用的复杂文档输入性能。内部�
 
 | 平台 | 下载地址 | 安装方式 |
 |---|---|---|
-| **macOS · Apple Silicon** | [下载 Lite 1.0.1 macOS 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | 下载 `.dmg`，拖入“应用程序” |
-| **Windows · x64** | [下载 v0.5.0 Windows 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.0win) | 下载 Windows 安装程序并运行 |
+| **macOS · 完整版** | [Mac App Store](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12) | 期刊模板、完整 LaTeX 环境与 Page 编辑（Beta） |
+| **macOS · Lite · Apple Silicon** | [下载 Lite 1.0.1](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | 下载 `.dmg`，拖入“应用程序” |
+| **Windows · x64** | [下载 v0.5.5 Windows 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win) | 下载 Windows 安装程序并运行 |
 
 完整操作说明：[acatex.cn/help](https://acatex.cn/help)
 
@@ -300,4 +291,3 @@ AcaTeX 想再往前一步：
 > **如果作者连描述这些结构的代码都不需要写呢？**
 
 <p align="center"><strong>Write visually. Typeset with LaTeX.</strong></p>
-
