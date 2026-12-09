@@ -8,7 +8,7 @@
 
 <p align="center">A visual, structured academic writing environment powered by LaTeX.</p>
 
-<p align="center"><strong>Public Preview · v0.5.5 · macOS (Apple Silicon) & Windows (x64)</strong></p>
+<p align="center"><strong>Public Preview · macOS Lite 1.0.1 (Apple Silicon) · Windows 0.5.5 (x64)</strong></p>
 
 <p align="center">Supports English and Chinese academic writing.</p>
 
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.5OS">
+  <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite">
     <img src="https://img.shields.io/badge/Download-macOS%20(Apple%20Silicon)-blue?style=for-the-badge&logo=apple" alt="Download AcaTeX for macOS">
   </a>
   <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win">
@@ -27,6 +27,11 @@
 </p>
 
 <p align="center"><a href="https://github.com/DarcyLuai/AcaTeX/releases">All releases</a> · <a href="https://github.com/DarcyLuai/AcaTeX/issues">Report an issue</a></p>
+
+
+> **macOS Lite 1.0.1:** [Download and release notes](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite). Developer ID signed, **not notarized**. No App Store purchases or built-in journal template catalog. Uses Tectonic and Biber; Complete's TeX Live incremental compilation is not enabled in Lite.
+>
+> **macOS Lite 1.0.1：**[下载与更新说明](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)。已通过 Developer ID 签名，**尚未公证**。不含 App Store 支付或内置期刊模板目录，使用 Tectonic 和 Biber；未启用 Complete 的 TeX Live 增量编译。
 
 ---
 
@@ -142,7 +147,7 @@ Optional typesetting components can be managed from **Settings → Typesetting C
 
 | Platform | Release | Package |
 |---|---|---|
-| **macOS — Apple Silicon** | [v0.5.0 macOS](https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.0mac) | Download the `.dmg` asset |
+| **macOS — Apple Silicon** | [Lite 1.0.1 macOS](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | Download the `.dmg` asset |
 | **Windows — x64** | [v0.5.0 Windows](https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.0win) | Download the Windows installer asset |
 
 **macOS:** Open the `.dmg`, drag AcaTeX into **Applications**, then launch it.
@@ -265,7 +270,7 @@ v0.5.0 优化了包含大量公式和引用的复杂文档输入性能。内部�
 
 | 平台 | 下载地址 | 安装方式 |
 |---|---|---|
-| **macOS · Apple Silicon** | [下载 v0.5.0 macOS 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.0mac) | 下载 `.dmg`，拖入“应用程序” |
+| **macOS · Apple Silicon** | [下载 Lite 1.0.1 macOS 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | 下载 `.dmg`，拖入“应用程序” |
 | **Windows · x64** | [下载 v0.5.0 Windows 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v0.5.0win) | 下载 Windows 安装程序并运行 |
 
 完整操作说明：[acatex.cn/help](https://acatex.cn/help)
@@ -295,3 +300,4 @@ AcaTeX 想再往前一步：
 > **如果作者连描述这些结构的代码都不需要写呢？**
 
 <p align="center"><strong>Write visually. Typeset with LaTeX.</strong></p>
+
