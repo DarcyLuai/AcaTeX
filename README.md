@@ -8,7 +8,7 @@
 
 <p align="center">A visual, structured academic writing environment powered by LaTeX.</p>
 
-<p align="center"><strong>macOS 1.0.1 · Full Version & Lite · Windows 0.5.5 (x64)</strong></p>
+<p align="center"><strong>macOS 1.0.1 · Full Version & Lite · Windows Lite 1.0.1 (x64)</strong></p>
 
 <p align="center">Supports English and Chinese academic writing.</p>
 
@@ -23,17 +23,17 @@
   <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite">
     <img src="https://img.shields.io/badge/Download-Lite%20for%20macOS-blue?style=for-the-badge&logo=apple" alt="Download AcaTeX Lite for macOS">
   </a>
-  <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win">
-    <img src="https://img.shields.io/badge/Download-Windows%20(x64)-blue?style=for-the-badge&logo=windows" alt="Download AcaTeX for Windows">
+  <a href="https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite-win">
+    <img src="https://img.shields.io/badge/Download-Lite%20for%20Windows%20(x64)-blue?style=for-the-badge&logo=windows" alt="Download AcaTeX Lite for Windows">
   </a>
 </p>
 
 <p align="center"><a href="https://github.com/DarcyLuai/AcaTeX/releases">All releases</a> · <a href="https://github.com/DarcyLuai/AcaTeX/issues">Report an issue</a></p>
 
 
-> **Lite 1.0.1:** This update brings the latest Writing improvements to Lite, focusing on long-document editing, language compatibility, and a simpler workspace. [Download Lite](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite).
+> **Lite 1.0.1:** This update brings the latest Writing improvements to Lite, focusing on long-document editing, language compatibility, and a simpler workspace. [Windows x64](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite-win) · [macOS Apple Silicon](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)
 >
-> **Lite 1.0.1：**本次更新同步最新 Writing 编辑体验，主要围绕长文写作、语言适配和界面交互进行优化。[下载 Lite](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)。
+> **Lite 1.0.1：**本次更新同步最新 Writing 编辑体验，主要围绕长文写作、语言适配和界面交互进行优化。[下载 Windows 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite-win) · [下载 macOS 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite)
 >
 > For journal templates and the full LaTeX environment, [get the full version on the Mac App Store](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12). 需要期刊模板和完整 LaTeX 环境，可[在 App Store 获取完整版](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12)。
 
@@ -144,7 +144,7 @@ Optional typesetting components can be managed from **Settings → Typesetting C
 |---|---|---|
 | **macOS — Full Version** | [Mac App Store](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12) | Journal templates, full LaTeX environment and Page editing (Beta) |
 | **macOS — Lite · Apple Silicon** | [Lite 1.0.1](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | Download the `.dmg` asset |
-| **Windows — x64** | [v0.5.5 Windows](https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win) | Download the Windows installer asset |
+| **Windows — x64** | [Lite 1.0.1 for Windows](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite-win) | Download the Windows installer asset |
 
 **macOS:** Get the full version from the Mac App Store, or open the Lite `.dmg` and drag AcaTeX Lite into **Applications**.
 
@@ -262,7 +262,7 @@ AcaTeX 提供模型无关的 AI 文档修改工作流，可配合 ChatGPT、Clau
 |---|---|---|
 | **macOS · 完整版** | [Mac App Store](https://apps.apple.com/cn/app/acatex/id6833295844?mt=12) | 期刊模板、完整 LaTeX 环境与 Page 编辑（Beta） |
 | **macOS · Lite · Apple Silicon** | [下载 Lite 1.0.1](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite) | 下载 `.dmg`，拖入“应用程序” |
-| **Windows · x64** | [下载 v0.5.5 Windows 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/V0.5.5win) | 下载 Windows 安装程序并运行 |
+| **Windows · x64** | [下载 Lite 1.0.1 Windows 版](https://github.com/DarcyLuai/AcaTeX/releases/tag/v1.0.1-lite-win) | 下载 Windows 安装程序并运行 |
 
 完整操作说明：[acatex.cn/help](https://acatex.cn/help)
 
